@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Chestnut Sans, hotlinked from chestnutai.com (served with CORS *) */
+@font-face { font-family: "chestnutSans"; src: url("https://www.chestnutai.com/_next/static/media/Chestnut_Sans_Display_375-s.p.3ey6q30mto4h0.ttf") format("truetype"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "chestnutSans"; src: url("https://www.chestnutai.com/_next/static/media/Chestnut_Sans_Display_450-s.p.3mjgsgd71rdf9.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "chestnutSans"; src: url("https://www.chestnutai.com/_next/static/media/Chestnut_Sans_Display_525-s.p.35xpbj42qr6lv.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "chestnutSans"; src: url("https://www.chestnutai.com/_next/static/media/Chestnut_Sans_Display_600-s.p.3dubx0-9958y5.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "chestnutSans"; src: url("https://www.chestnutai.com/_next/static/media/Chestnut_Sans_Display_700-s.p.00cgkjw4141u4.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+/* tokens from chestnutai.com computed styles */
+@theme {
+  --color-cream: #f4f1ed;
+  --color-card: #faf8f4;
+  --color-ink: #281305;
+  --color-bark: #512807;
+  --color-nut: #873b15;
+  --color-sand: #e5d3bd;
+  --color-gray: #6b7280;
+  --color-line: #e5e7eb;
+  --color-leaf: #059669;
+  --color-mint: #d1fae5;
+  --color-rose: #b42318;
+  --font-sans: "chestnutSans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html { background: var(--color-cream); }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-bark); font-weight: 300; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+@layer base { h1, h2, h3 { text-wrap: balance; color: var(--color-ink); } }
+p { text-wrap: pretty; }
+.tnum { font-variant-numeric: tabular-nums; }
+::selection { background: var(--color-nut); color: #fff; }
+:focus-visible { outline: 3px solid var(--color-nut); outline-offset: 3px; border-radius: 8px; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+input[type=range] { -webkit-appearance: none; appearance: none; background: transparent; width: 100%; }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 99px; background: var(--color-sand); }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 22px; width: 22px; border-radius: 50%; background: var(--color-ink); margin-top: -8px; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(40,19,5,.3); cursor: grab; }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 99px; background: var(--color-sand); }
+input[type=range]::-moz-range-thumb { height: 16px; width: 16px; border-radius: 50%; background: var(--color-ink); border: 3px solid #fff; cursor: grab; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
